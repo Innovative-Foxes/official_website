@@ -1,6 +1,6 @@
-import { Box, Grid } from "@chakra-ui/react";
+import { Box } from "@chakra-ui/react";
 import CustomContainer from "../../ui/Container/Container";
-import TestimonialCard from "./TestimonialCard";
+import TestimonialSlider from "./TestimonialSlider";
 
 const testimonials = [
   {
@@ -19,27 +19,20 @@ const testimonials = [
     company: "Ericsson",
     companyLink: "https://www.ericsson.com/en",
   },
+  {
+    id: 3,
+    quote:
+      "Innovative Foxes played a key role in the successful launch of our web assets, delivering high-performance, mobile-responsive Marketo landing pages and email templates. Their strong expertise, agility, and proactive approach ensured smooth execution and consistently on-time delivery. Communication was always clear and efficient, and they proved to be a highly reliable partner throughout the process. Overall, the collaboration resulted in a high level of client satisfaction, making them a trusted partner for future projects.",
+    author: "Carlos Ruiz",
+    company: "Kapturall",
+  },
 ];
 
 const Testimonial = () => {
   return (
     <Box mt={{ base: 16, md: 32 }}>
       <CustomContainer>
-        <Grid
-          templateColumns={{ base: "1fr", md: "1fr 1fr" }}
-          gap={6}
-          alignItems="stretch"
-        >
-          {testimonials.map((testimonial) => (
-            <TestimonialCard
-              key={testimonial.id}
-              quote={testimonial.quote}
-              author={testimonial.author}
-              company={testimonial.company}
-              companyLink={testimonial.companyLink}
-            />
-          ))}
-        </Grid>
+        <TestimonialSlider testimonials={testimonials} />
       </CustomContainer>
     </Box>
   );

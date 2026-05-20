@@ -1,0 +1,68 @@
+.testimonialSlider.swiper {
+  width: 100%;
+  height: auto;
+  background: transparent !important;
+  border-radius: 0;
+  position: relative;
+  padding: 16px 24px 56px;
+}
+
+@media (min-width: 768px) {
+  .testimonialSlider.swiper {
+    padding: 16px 40px 56px;
+  }
+}
+
+.testimonialSlider .testimonialSlider-slide {
+  height: auto;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  background: transparent !important;
+  padding: 0;
+  font-size: inherit;
+}
+
+.testimonialSlider.swiper .swiper-pagination,
+.testimonialSlider .swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 0;
+}
+
+.testimonialSlider .swiper-pagination-bullet {
+  background: #1a2a3a;
+  opacity: 0.3;
+  transition: opacity 0.2s ease;
+}
+
+.testimonialSlider .swiper-pagination-bullet-active {
+  background: #f78523;
+  opacity: 1;
+}
+
+.testimonialSlider.swiper::before,
+.testimonialSlider.swiper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 32px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.testimonialSlider.swiper::before {
+  left: 0;
+  background: linear-gradient(to right, #fff 30%, rgba(255, 255, 255, 0));
+}
+
+.testimonialSlider.swiper::after {
+  right: 0;
+  background: linear-gradient(to left, #fff 30%, rgba(255, 255, 255, 0));
+}
+
+@media (min-width: 768px) {
+  .testimonialSlider.swiper::before,
+  .testimonialSlider.swiper::after {
+    width: 48px;
+  }
+}
