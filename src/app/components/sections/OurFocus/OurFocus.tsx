@@ -81,7 +81,7 @@ const OurFocus = () => {
             <Image
               alt="Logo"
               maxW="180px"
-              src="/images/png/footer-logo-dark.png"
+              src="/images/png/innovative-foxes-logo-dark.png"
               w="100%"
             />
           </HStack>
@@ -99,7 +99,7 @@ const OurFocus = () => {
               <Image
                 alt="Logo"
                 maxW="180px"
-                src="/images/png/footer-logo-dark.png"
+                src="/images/png/innovative-foxes-logo-dark.png"
                 w="100%"
               />
             </HStack>

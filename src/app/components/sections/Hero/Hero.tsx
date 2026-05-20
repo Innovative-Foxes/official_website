@@ -5,7 +5,6 @@ import {
   Heading,
   Icon,
   Image,
-  Link,
   Text,
   VStack,
 } from "@chakra-ui/react";
@@ -37,22 +36,12 @@ const Hero = () => {
   return (
     <CustomContainer>
       <VStack justifyContent="center" mt={{ base: 10, md: 20 }}>
-        <Link
-          _hover={{ scale: "105%" }}
-          animation="ease-in-out"
-          animationDuration="fastest"
-          href="/"
-          outline="none"
-          transition="all"
-        >
-          <Image
-            alt="Logo"
-            src="/images/png/hero-logo-v2.png"
-            w="80px"
-            filter="drop-shadow(0 10px 8px rgb(0 0 0 / 0.04)) drop-shadow(0 4px 3px rgb(0 0 0 / 0.1))"
-          />
-        </Link>
-        <Box textAlign="center">
+        <Image
+          alt="Logo"
+          src="/images/png/innovative-foxes-logo-dark.png"
+          w={{ base: "250px", md: "340px" }}
+        />
+        <Box textAlign="center" mt={6}>
           <Heading
             as="h1"
             fontSize={{ base: "3xl", md: "6xl" }}
