@@ -55,11 +55,11 @@ const faqItems: FAQItem[] = [
     title: "Can you match our existing brand and design requirements?",
     text: "Yes! We work closely with your brand guidelines, existing design assets, and style preferences to create templates that perfectly align with your brand identity. Whether you have a complete brand guide or just a logo and color palette, we'll ensure your templates maintain consistent branding across all touchpoints.",
   },
-  // {
-  //   value: "not-marketo",
-  //   title: "We don’t use Marketo. Can you still work with us?",
-  //   text: "Absolutely. While Marketo is our primary focus, our team is also skilled in other marketing automation platforms like Salesforce Marketing Cloud (SFMC) and Pardot. If your team is on a different platform, we’re happy to discuss your setup and explore how we can best support your goals.",
-  // },
+  {
+    value: "not-marketo",
+    title: "We don’t use Marketo. Can you still work with us?",
+    text: "Absolutely. While Marketo is our primary focus, our team is also skilled in other marketing automation platforms like Salesforce Marketing Cloud (SFMC) and Pardot. If your team is on a different platform, we’re happy to discuss your setup and explore how we can best support your goals.",
+  },
 ];
 
 const FAQ = () => {
