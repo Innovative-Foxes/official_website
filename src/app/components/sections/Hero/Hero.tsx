@@ -35,7 +35,7 @@ const Hero = () => {
 
   return (
     <CustomContainer>
-      <VStack justifyContent="center" mt={{ base: 10, md: 20 }}>
+      <VStack justifyContent="center" mt={{ base: 10, md: 12 }}>
         <Image
           alt="Logo"
           src="/images/png/innovative-foxes-logo-dark.png"
