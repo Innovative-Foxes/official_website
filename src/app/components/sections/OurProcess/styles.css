@@ -12,3 +12,39 @@
 .swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
   background: var(--swiper-pagination-color, #f78523) !important;
 }
+
+/* Shared slider styles (moved from the removed team carousel stylesheet) */
+.swiper-slide {
+  text-align: left;
+  font-size: 18px;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #01203f;
+  width: 40px;
+  height: 40px;
+}
+
+.swiper-pagination-fraction {
+  color: #01203f;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .swiper-pagination-fraction {
+    display: none !important;
+  }
+}
+
+.swiper-pagination-fraction,
+.swiper-pagination-custom,
+.swiper-horizontal > .swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 1.5rem;
+}

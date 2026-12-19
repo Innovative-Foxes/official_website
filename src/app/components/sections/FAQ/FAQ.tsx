@@ -129,9 +129,9 @@ const FAQ = () => {
                       color="blueCustom"
                       fontSize="sm"
                       fontWeight="medium"
-                      href="mailto:hello@innovativefoxes.com"
+                      href="mailto:tyrell@innovativefoxes.com"
                     >
-                      hello@innovativefoxes.com
+                      tyrell@innovativefoxes.com
                     </Link>
                   </VStack>
                 </VStack>

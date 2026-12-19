@@ -48,8 +48,8 @@ const FixedNavbar = () => {
     },
     {
       id: 3,
-      label: "Meet The Team",
-      href: "#meet-the-team",
+      label: "Meet Tyrell",
+      href: "#meet-tyrell",
     },
     {
       id: 5,

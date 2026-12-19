@@ -217,9 +217,9 @@ export default function TermsPage() {
                     _hover={{ textDecoration: "underline" }}
                     color="blueCustom.600"
                     fontWeight="500"
-                    href="mailto:hello@innovativefoxes.com"
+                    href="mailto:tyrell@innovativefoxes.com"
                   >
-                    hello@innovativefoxes.com
+                    tyrell@innovativefoxes.com
                   </Link>
                   .
                 </Text>
