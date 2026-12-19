@@ -40,22 +40,42 @@ const Footer = () => {
                     w="auto"
                   />
                 </Link>
-                <VStack alignItems="flex-start" gap={1} color="offWhite" opacity={0.7}>
-                  <Text fontSize="xs" letterSpacing="wider" textTransform="uppercase" opacity={0.5} mb={1}>
+                <VStack
+                  alignItems="flex-start"
+                  gap={1}
+                  color="offWhite"
+                  opacity={0.7}
+                >
+                  <Text
+                    fontSize="xs"
+                    letterSpacing="wider"
+                    textTransform="uppercase"
+                    opacity={0.5}
+                    mb={1}
+                  >
                     Local time
                   </Text>
                   <Text fontSize="sm">
-                    Vancouver&ensp;→&ensp;<Clock timezone="US/Pacific" />
+                    Vancouver&ensp;→&ensp;
+                    <Clock timezone="US/Pacific" />
                   </Text>
                   <Text fontSize="sm">
-                    Montreal&ensp;→&ensp;<Clock timezone="America/Montreal" />
+                    Montreal&ensp;→&ensp;
+                    <Clock timezone="America/Montreal" />
                   </Text>
                 </VStack>
               </VStack>
             </GridItem>
             {/* Right — email CTA */}
-            <GridItem display="flex" alignItems={{ base: "flex-start", md: "flex-end" }} flexDirection="column">
-              <VStack alignItems={{ base: "flex-start", md: "flex-end" }} gap={3}>
+            <GridItem
+              display="flex"
+              alignItems={{ base: "flex-start", md: "flex-end" }}
+              flexDirection="column"
+            >
+              <VStack
+                alignItems={{ base: "flex-start", md: "flex-end" }}
+                gap={3}
+              >
                 <Text
                   color="offWhite"
                   fontSize="xs"
@@ -66,15 +86,19 @@ const Footer = () => {
                   Say hello
                 </Text>
                 <Link
-                  _hover={{ color: "white", textDecoration: "none", letterSpacing: "0.02em" }}
+                  _hover={{
+                    color: "white",
+                    textDecoration: "none",
+                    letterSpacing: "0.02em",
+                  }}
                   color="orangeCustom"
                   fontSize="lg"
                   fontWeight="medium"
-                  href="mailto:hello@innovativefoxes.com"
+                  href="mailto:tyrell@innovativefoxes.com"
                   target="_blank"
                   transition="all 0.2s ease"
                 >
-                  hello@innovativefoxes.com
+                  tyrell@innovativefoxes.com
                 </Link>
               </VStack>
             </GridItem>
@@ -88,17 +112,27 @@ const Footer = () => {
             fontSize="xs"
             gap={4}
             justifyContent={{ base: "flex-start", md: "space-between" }}
-            mt={{base: 0, md: 4}}
+            mt={{ base: 0, md: 4 }}
             opacity={0.4}
             w="full"
           >
-            <Text letterSpacing="wide">© {new Date().getFullYear()} Innovative Foxes</Text>
+            <Text letterSpacing="wide">
+              © {new Date().getFullYear()} Innovative Foxes
+            </Text>
             <HStack gap={4}>
-              <Link _hover={{ opacity: 1, textDecoration: "underline" }} href="/privacy" target="_blank">
+              <Link
+                _hover={{ opacity: 1, textDecoration: "underline" }}
+                href="/privacy"
+                target="_blank"
+              >
                 Privacy
               </Link>
               <Separator height="3" orientation="vertical" />
-              <Link _hover={{ opacity: 1, textDecoration: "underline" }} href="/terms" target="_blank">
+              <Link
+                _hover={{ opacity: 1, textDecoration: "underline" }}
+                href="/terms"
+                target="_blank"
+              >
                 Terms
               </Link>
             </HStack>

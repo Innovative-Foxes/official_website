@@ -76,7 +76,7 @@ export default function NotFound() {
               />
               <PrimaryButton
                 label="Contact Us"
-                url="mailto:hello@innovativefoxes.com"
+                url="mailto:tyrell@innovativefoxes.com"
                 variation="secondary"
               />
             </HStack>
